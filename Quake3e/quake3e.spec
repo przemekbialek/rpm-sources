@@ -1,5 +1,5 @@
-%global commitdate 20261227
-%global commithash 22a0a58677d2c80c00a56e6022a4138edf93dc37
+%global commitdate 20261228
+%global commithash fb2389ea8ce53dc6d5c747e4025c3cda7ebe2818
 %global shortcommit %(c=%{commithash}; echo ${c:0:7})
 %define debug_package %{nil}
 Name:           Quake3e
